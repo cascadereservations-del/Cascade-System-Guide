@@ -89,7 +89,7 @@ summary: What the guest does on the booking site, what the office does with the 
 <h4 id="s7-confirm-steps">Confirm or decline a payment</h4>
 <ol class="steps">
   <li>Open the receipt card in the Finance group.</li>
-  <li>Read what the system read from the photo: amount, channel, reference. Read any warning such as <em>SHORT</em>.</li>
+  <li>Read what the system read from the photo: amount, channel, reference. Read any warning such as <em>SHORT</em>. A new booking expects the full stay. A receipt for the stay plus PHP 800 is fine: the card says the stay and deposit are received, even if the dashboard comparison shows a mismatch. <em>NOT the full stay</em> means the stay is not paid in full.</li>
   <li>Open your GCash or bank app. Check the money is really there. The photo alone is not proof.</li>
   <li>Tap <strong>Confirm booking</strong> if the money is there. Tap <strong>Decline</strong> if it is not.</li>
   <li>Read the answer on the card.</li>
@@ -125,7 +125,7 @@ summary: What the guest does on the booking site, what the office does with the 
 <h3 id="s7-cancel">If a guest cancels</h3>
 <ul>
   <li>Use <strong>Cancel booking</strong> on the booking page in the dashboard. See <a href="#s6-booking-detail">Booking detail</a>. The guest gets a message from the system and the dates are freed.</li>
-  <li>No refund is made by that button. The owner or Marifel handles a refund by hand. The rule: free until 5 days before check-in, refunded within 3 business days. Inside 5 days, or a no-show, we keep 50% of the stay and return the deposit in full. One free date move is allowed up to 5 days before check-in. After a government-declared calamity or an airport closure: new dates or a full refund.</li>
+  <li>No refund is made by that button. The owner or Marifel handles a refund by hand. The rule: free until 5 days before check-in, refunded within 3 business days. Inside 5 days, or a no-show, we keep 50% of the stay, refund the rest and return the deposit in full. One free date move is allowed up to 5 days before check-in. After a government-declared calamity or an airport closure: new dates or a full refund.</li>
   <li>Airbnb bookings follow Airbnb&#39;s own cancellation rules.</li>
 </ul>
 
@@ -160,7 +160,7 @@ summary: What the guest does on the booking site, what the office does with the 
 <h3 id="s7-door-code">The door code</h3>
 <aside class="callout danger"><p>Every guest gets a <strong>new</strong> door code. The system never sends it and never knows it. You set the code in the lock app and send it to the guest yourself. This guide never shows a code. Never write one in a group chat.</p></aside>
 <div class="tg-card" data-group="Finance">
-  <div class="tg-text">🔑 DOOR CODE READY TO SEND · DIR-SAMPLE<br>Sample Guest · check-in soon · ID on file<br>Stay paid, deposit received (sample)<br>📨 Hello Sample Guest, your door code for your stay is [door code]. Please keep it private.</div>
+  <div class="tg-text">🔑 DOOR CODE READY TO SEND · DIR-SAMPLE<br>Sample Guest · check-in soon · ID on file<br>✅ Booking confirmed · PHP 3,382 received<br>⚠️ PHP 800 deposit: confirm received before sending the PIN. Policy: the PIN follows full payment, IDs and the PHP 800 deposit.<br>📨 Hello Sample Guest, your door code for your stay is [door code]. Please keep it private.</div>
   <div class="tg-buttons">
     <button type="button" class="tg-btn" data-who="Anyone in the group">📄 Show as text</button>
   </div>
@@ -168,7 +168,7 @@ summary: What the guest does on the booking site, what the office does with the 
 </div>
 <ol class="steps">
   <li>Wait for the <strong>DOOR CODE READY TO SEND</strong> card.</li>
-  <li>Check the stay is paid, the IDs are in and the PHP 800 deposit is received. Send the code by hand only then. If the booking was made under the old rule (part paid), its balance must be paid too. If the card shows a warning, ask the owner before you go on.</li>
+  <li>Check the card: <em>Booking confirmed</em> shows the stay payment and <em>ID on file</em> shows the IDs. The card does not record the PHP 800 deposit: check GCash or the bank app that it arrived. If the card shows a <em>Balance</em> line, the booking was made under the old rule (part paid): confirm the balance is received too. Send the code by hand only then. If the card shows any other warning, ask the owner before you go on.</li>
   <li>Set a new code for this guest in the lock app.</li>
   <li>Tap <strong>Show as text</strong>. Copy the text. Put the new code in the marked spot.</li>
   <li>Send it to the guest yourself, on Messenger or by e-mail.</li>
@@ -182,7 +182,7 @@ summary: What the guest does on the booking site, what the office does with the 
   <li data-time="Day 0" data-group="OPS"><strong>Confirmation.</strong> The guest gets message 1. The OPS group sees a CONFIRMED card.</li>
   <li data-time="2 days before" data-group="OPS"><strong>Arrival details.</strong> Message 2 goes out between 15:00 and 21:00.</li>
   <li data-time="Up to 7 days before" data-group="Finance"><strong>Door code card.</strong> Once the ID is on file. You set a new code and send it.</li>
-  <li data-time="Day before" data-group="Finance"><strong>Deposit.</strong> The guest pays the PHP 800 deposit, if it was not paid with the booking. The door code card shows if it was received.</li>
+  <li data-time="Day before" data-group="Finance"><strong>Deposit.</strong> The guest pays the PHP 800 deposit, if it was not paid with the booking. The door code card does not record it: check GCash or the bank app before you send the code.</li>
   <li data-time="Check-in 14:00" data-group="OPS"><strong>Stay begins.</strong> The morning card in OPS lists the arrival.</li>
   <li data-time="Mid-stay" data-group="OPS"><strong>Refresh.</strong> Message 4, for stays of 5 nights or more.</li>
   <li data-time="09:00-12:00" data-group="OPS"><strong>Check-out reminder.</strong> Message 5.1.</li>

@@ -9,14 +9,14 @@
 <text x="34" y="40.5" font-family="inherit" font-size="13" font-weight="700" text-anchor="middle" style="fill:var(--bg)">1</text>
 <path d="M180 64V85" fill="none" marker-end="url(#bf-arrow)" style="stroke:var(--text-muted);stroke-width:2"/>
 <rect x="12" y="88" width="336" height="52" rx="8" style="fill:var(--surface-raised);stroke:var(--border-strong);stroke-width:1.5"/>
-<text x="56" y="110.5" font-family="inherit" font-size="13" font-weight="700" text-anchor="start" style="fill:var(--text-heading)">Guest pays 50% or in full</text>
+<text x="56" y="110.5" font-family="inherit" font-size="13" font-weight="700" text-anchor="start" style="fill:var(--text-heading)">Guest pays the full stay</text>
 <text x="56" y="127.5" font-family="inherit" font-size="13" font-weight="400" text-anchor="start" style="fill:var(--text)">Then uploads a receipt</text>
 <circle cx="34" cy="114.0" r="12" style="fill:var(--bronze)"/>
 <text x="34" y="118.5" font-family="inherit" font-size="13" font-weight="700" text-anchor="middle" style="fill:var(--bg)">2</text>
 <path d="M180 142V163" fill="none" marker-end="url(#bf-arrow)" style="stroke:var(--text-muted);stroke-width:2"/>
 <rect x="12" y="166" width="336" height="98" rx="8" style="fill:var(--surface-raised);stroke:var(--border-strong);stroke-width:1.5"/>
 <text x="56" y="188.5" font-family="inherit" font-size="13" font-weight="700" text-anchor="start" style="fill:var(--text-heading)">Dates are held</text>
-<text x="56" y="205.5" font-family="inherit" font-size="13" font-weight="400" text-anchor="start" style="fill:var(--text)">Nobody else can book them</text>
+<text x="56" y="205.5" font-family="inherit" font-size="13" font-weight="400" text-anchor="start" style="fill:var(--text)">Only when check-in is 5+ days away</text>
 <line x1="22" y1="218" x2="338" y2="218" style="stroke:var(--border-strong);stroke-width:1;stroke-dasharray:4 3"/>
 <text x="56" y="239.5" font-family="inherit" font-size="13" font-weight="400" text-anchor="start" style="fill:var(--text-muted)">Unpaid after 24 hours:</text>
 <text x="56" y="256.5" font-family="inherit" font-size="13" font-weight="400" text-anchor="start" style="fill:var(--text-muted)">the hold is released.</text>
