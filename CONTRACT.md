@@ -49,8 +49,12 @@ Fixed chapter ids, orders and owners:
 | s0-welcome | 0 | L5 | both | all |
 | s1-big-picture | 10 | L5 | both | all |
 | s2-apps-logins | 20 | L5 | both | all |
-| s14-staff-app | 25 | L8 | both | all |
-| s15-whats-changed | 27 | L8 | both | all |
+| s14-staff-app | 21 | L8 | both | all |
+| s15-app-today | 22 | L8 | both | all |
+| s16-app-calendar-tasks | 23 | L8 | both | all |
+| s17-app-stock-pay | 24 | L8 | both | all |
+| s18-payment-rule | 26 | L8 | both | all |
+| s19-guide-site | 27 | L8 | both | all |
 | s3-manual-tour | 30 | L2 | both | cleaner |
 | s4-turnover | 40 | L2 | both | cleaner |
 | s5-power-safety | 50 | L2 | both | cleaner |
@@ -158,6 +162,7 @@ Admin chapters name systems, never credentials; for anything sensitive write "se
 
 - `img/site/hero.webp` `img/site/booking-form.webp` `img/site/payment.webp`
 - `img/guide/gate.webp` `img/guide/welcome.webp`
+- `img/staff/signin.webp` `img/staff/today.webp` `img/staff/guest-card.webp` `img/staff/today-work.webp` `img/staff/calendar.webp` `img/staff/notices.webp` `img/staff/tasks.webp` `img/staff/inventory.webp` `img/staff/fee.webp` `img/staff/fee-send.webp` `img/staff/owner-needs.webp` `img/staff/owner-pay.webp` `img/staff/owner-arrival.webp` `img/staff/owner-inquiries.webp` `img/guide/gate-v9.webp` `img/site/hero-v9.webp` (Staff app practice mode and the live public pages, 2026-11-26)
 - `img/manual/login.webp` `img/manual/dashboard.webp` `img/manual/cleaning.webp` `img/manual/sops.webp`
 - `img/cleaner/signin.webp` `img/cleaner/phase-0.webp` `img/cleaner/phase-1.webp` `img/cleaner/phase-2.webp` `img/cleaner/phase-3.webp` `img/cleaner/supply-log.webp` `img/cleaner/phase-4.webp` `img/cleaner/submit.webp`
 - `img/dashboard/signin.webp` `img/dashboard/today.webp` `img/dashboard/bookings.webp` `img/dashboard/calendar.webp` `img/dashboard/inquiries.webp` `img/dashboard/booking-detail.webp` `img/dashboard/guests.webp` `img/dashboard/cleaning-log.webp` `img/dashboard/cleaning-report.webp` `img/dashboard/stock.webp` `img/dashboard/finance-review.webp` `img/dashboard/pricing.webp` `img/dashboard/staff.webp` `img/dashboard/health.webp` `img/dashboard/cleaner-view.webp`

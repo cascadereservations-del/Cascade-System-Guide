@@ -460,3 +460,23 @@ figure.diagram svg { display: block; width: 100%; height: auto; }
 .lock-form button { min-height: 44px; border: 0; border-radius: 10px; background: var(--accent); color: var(--accent-ink, #1C1006); font: inherit; font-weight: 700; cursor: pointer; }
 .lock-remember { display: flex; gap: 8px; align-items: center; color: var(--text-muted); }
 #lock-msg { min-height: 1.4em; margin: 0; color: var(--text-muted); }
+
+/* phone screenshots and number cards (s14 to s19, 2026-11-26) */
+figure.phone { display: grid; gap: 12px 24px; }
+figure.phone .annotated-frame, figure.phone > img { width: min(100%, 300px); margin-inline: auto; }
+figure.phone img, img.phone-shot { display: block; width: 100%; height: auto; border-radius: 20px; border: 1px solid var(--border-strong); box-shadow: var(--shadow); }
+img.phone-shot { width: min(100%, 240px); margin: 0 auto 12px; }
+figure.strip .annotated-frame, figure.strip > img { width: min(100%, 420px); }
+figure.strip img { display: block; width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--border-strong); }
+@media (min-width: 760px) {
+  figure.phone { grid-template-columns: 300px 1fr; align-items: start; }
+  figure.phone .annotated-frame, figure.phone > img { grid-column: 1; grid-row: 1 / span 2; }
+  figure.phone ol.legend { grid-column: 2; grid-row: 1; margin-top: 0; }
+  figure.phone figcaption { grid-column: 2; grid-row: 2; }
+}
+.stat-cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 10px; margin: 1.2rem 0; }
+.stat-cards .stat { border: 1px solid var(--border); border-radius: var(--r); background: var(--surface); padding: 14px; }
+.stat-cards .stat strong { display: block; font-size: 1.5rem; line-height: 1.15; color: var(--text-heading); }
+.stat-cards .stat span { display: block; margin-top: 6px; font-size: .9rem; color: var(--text-muted); }
+.stat-cards .stat span strong { display: inline; font-size: inherit; }
+.stat-cards .stat s { display: block; margin-top: 6px; font-size: .8rem; color: var(--text-muted); }
