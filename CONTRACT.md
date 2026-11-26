@@ -49,6 +49,8 @@ Fixed chapter ids, orders and owners:
 | s0-welcome | 0 | L5 | both | all |
 | s1-big-picture | 10 | L5 | both | all |
 | s2-apps-logins | 20 | L5 | both | all |
+| s14-staff-app | 25 | L8 | both | all |
+| s15-whats-changed | 27 | L8 | both | all |
 | s3-manual-tour | 30 | L2 | both | cleaner |
 | s4-turnover | 40 | L2 | both | cleaner |
 | s5-power-safety | 50 | L2 | both | cleaner |
