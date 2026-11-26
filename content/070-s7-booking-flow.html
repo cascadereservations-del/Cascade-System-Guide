@@ -36,11 +36,12 @@ summary: What the guest does on the booking site, what the office does with the 
     <p>Then they tap <strong>Review price &amp; payment</strong>.</p>
   </div>
   <div class="wt-step" data-title="3. Step 2: Review &amp; Pay">
-    <img src="img/site/payment.webp" alt="Booking form step 2 showing the price breakdown, the Reserve 50 percent and Pay in Full choice and the payment methods">
-    <p>The guest sees the price, then chooses how much to pay now:</p>
+    <img src="img/site/payment.webp" alt="Booking form step 2 showing the price breakdown and the payment methods">
+    <p>The guest sees the price. The full stay is due now to confirm. There is no 50% reservation fee, no balance and no choice of how much to pay.</p>
     <ul>
-      <li><strong>Reserve (50%)</strong> holds the dates now. It is a <span class="term" data-term="reservation-fee">reservation fee</span> of half the total. It is offered only when check-in is 5 days away or more.</li>
-      <li><strong>Pay in Full</strong> pays everything. When check-in is less than 5 days away, this is the only choice. There is no 50% reservation.</li>
+      <li>When check-in is 5 days away or more, the dates are held for 24 hours while the guest sends the payment.</li>
+      <li>When check-in is less than 5 days away, there is no hold. The guest pays first, then submits the request with the receipt.</li>
+      <li>The <span class="term" data-term="deposit">security deposit</span> of PHP 800 is shown separately. It is paid with the booking or by the day before check-in.</li>
     </ul>
     <p>They then pick <strong>Bank Transfer</strong> or <strong>GCash</strong>. The page shows the payment details and buttons to copy the account number and the amount.</p>
   </div>
@@ -48,7 +49,7 @@ summary: What the guest does on the booking site, what the office does with the 
     <p>The guest sends the money in their own banking app, then taps <strong>Tap to upload</strong> under <strong>Attach Your Payment Screenshot</strong>. It accepts JPG, PNG or PDF up to 5 MB. Then they tap <strong>Submit reservation request</strong>. (After a late-booking notice, the button reads <strong>I&#39;ve sent the payment</strong>.)</p>
   </div>
   <div class="wt-step" data-title="5. The success message">
-    <p>A box says <strong>Reservation request received</strong>, with a reference such as <strong>DIR-SAMPLE</strong>. It says the dates are <strong>not confirmed</strong> until a personal confirmation arrives. It also says the balance and the deposit are collected at least a day before check-in.</p>
+    <p>A box says <strong>Reservation request received</strong>, with a reference such as <strong>DIR-SAMPLE</strong>. It says the dates are <strong>not confirmed</strong> until a personal confirmation arrives. It also says the PHP 800 security deposit is paid with the booking or by the day before check-in.</p>
   </div>
 </div>
 
@@ -56,9 +57,8 @@ summary: What the guest does on the booking site, what the office does with the 
 <table>
   <thead><tr><th>Amount</th><th>When</th><th>Notes</th></tr></thead>
   <tbody>
-    <tr><td><span class="term" data-term="reservation-fee">Reservation fee</span> (50% of the total)</td><td>With the request</td><td>The guest can pay the full amount instead. When check-in is less than 5 days away, only full payment is offered. The fee is refunded when the guest cancels 5 or more days before check-in. Under 5 days, it is kept.</td></tr>
-    <tr><td><span class="term" data-term="balance">Balance</span> (the other 50%)</td><td>At least one day before check-in</td><td>Collected together with the deposit.</td></tr>
-    <tr><td><span class="term" data-term="deposit">Security deposit</span>: PHP 1,000</td><td>At least one day before check-in, with the balance</td><td>Returned after the check-out check finds no problem.</td></tr>
+    <tr><td>The stay, in full</td><td>With the request, to confirm</td><td>No 50% fee and no balance. For 28 nights or more: the first month (28 nights) to confirm, then monthly, arranged by the host. A booking made under the old rule (part paid) keeps its <span class="term" data-term="balance">balance</span> until it ends.</td></tr>
+    <tr><td><span class="term" data-term="deposit">Security deposit</span>: PHP 800</td><td>With the booking, or by the day before check-in</td><td>Refundable. Returned to the same account or payment mode it came from, as soon as possible and within 3 business days of check-out.</td></tr>
   </tbody>
 </table>
 <p>Check-in is at 2:00 PM. Check-out is at 12:00 noon. The booking site is always the source for these words. See <a href="#s12-policies-glossary">Policies and glossary</a>.</p>
@@ -125,7 +125,7 @@ summary: What the guest does on the booking site, what the office does with the 
 <h3 id="s7-cancel">If a guest cancels</h3>
 <ul>
   <li>Use <strong>Cancel booking</strong> on the booking page in the dashboard. See <a href="#s6-booking-detail">Booking detail</a>. The guest gets a message from the system and the dates are freed.</li>
-  <li>No refund is made by that button. The owner or Marifel handles a refund by hand. The rule: 5 or more days before check-in the reservation fee is refunded. Under 5 days it is kept.</li>
+  <li>No refund is made by that button. The owner or Marifel handles a refund by hand. The rule: free until 5 days before check-in, refunded within 3 business days. Inside 5 days, or a no-show, we keep 50% of the stay and return the deposit in full. One free date move is allowed up to 5 days before check-in. After a government-declared calamity or an airport closure: new dates or a full refund.</li>
   <li>Airbnb bookings follow Airbnb&#39;s own cancellation rules.</li>
 </ul>
 
@@ -148,7 +148,7 @@ summary: What the guest does on the booking site, what the office does with the 
   <thead><tr><th>Message</th><th>When it goes</th><th>What it says, in plain words</th></tr></thead>
   <tbody>
     <tr><td>1. Confirmation</td><td>Right after you confirm. If you confirmed in the dashboard, at the next hourly run.</td><td>Your stay is confirmed.</td></tr>
-    <tr><td>2. Arrival details and balance</td><td>2 days before check-in, between 15:00 and 21:00. Skipped if the booking was confirmed less than 2 days before check-in.</td><td>How to arrive, and the balance and deposit due.</td></tr>
+    <tr><td>2. Arrival details</td><td>2 days before check-in, between 15:00 and 21:00. Skipped if the booking was confirmed less than 2 days before check-in.</td><td>How to arrive. A booking made under the old rule (part paid) also gets its balance and when it is due.</td></tr>
     <tr><td>3. Door code</td><td><strong>Never sent by the system.</strong> A card comes to Finance when the guest ID is on file and check-in is today to 7 days away.</td><td>You send it. See below.</td></tr>
     <tr><td>4. Mid-stay refresh</td><td>Stays of 5 nights or more, about day 4 of the stay (day 3 for 5 or 6 nights), between 15:00 and 21:00.</td><td>A check-in on how the stay is going.</td></tr>
     <tr><td>5.1 Check-out reminder</td><td>Check-out day, between 09:00 and 12:00.</td><td>Check-out is at 12:00 noon. Lights and aircon off, key card with the remotes on the tray.</td></tr>
@@ -160,7 +160,7 @@ summary: What the guest does on the booking site, what the office does with the 
 <h3 id="s7-door-code">The door code</h3>
 <aside class="callout danger"><p>Every guest gets a <strong>new</strong> door code. The system never sends it and never knows it. You set the code in the lock app and send it to the guest yourself. This guide never shows a code. Never write one in a group chat.</p></aside>
 <div class="tg-card" data-group="Finance">
-  <div class="tg-text">🔑 DOOR CODE READY TO SEND · DIR-SAMPLE<br>Sample Guest · check-in soon · ID on file<br>Deposit and balance: received (sample)<br>📨 Hello Sample Guest, your door code for your stay is [door code]. Please keep it private.</div>
+  <div class="tg-text">🔑 DOOR CODE READY TO SEND · DIR-SAMPLE<br>Sample Guest · check-in soon · ID on file<br>Stay paid, deposit received (sample)<br>📨 Hello Sample Guest, your door code for your stay is [door code]. Please keep it private.</div>
   <div class="tg-buttons">
     <button type="button" class="tg-btn" data-who="Anyone in the group">📄 Show as text</button>
   </div>
@@ -168,7 +168,7 @@ summary: What the guest does on the booking site, what the office does with the 
 </div>
 <ol class="steps">
   <li>Wait for the <strong>DOOR CODE READY TO SEND</strong> card.</li>
-  <li>Check the card says the deposit and balance are received. If it shows a warning, ask the owner before you go on.</li>
+  <li>Check the stay is paid, the IDs are in and the PHP 800 deposit is received. Send the code by hand only then. If the booking was made under the old rule (part paid), its balance must be paid too. If the card shows a warning, ask the owner before you go on.</li>
   <li>Set a new code for this guest in the lock app.</li>
   <li>Tap <strong>Show as text</strong>. Copy the text. Put the new code in the marked spot.</li>
   <li>Send it to the guest yourself, on Messenger or by e-mail.</li>
@@ -182,7 +182,7 @@ summary: What the guest does on the booking site, what the office does with the 
   <li data-time="Day 0" data-group="OPS"><strong>Confirmation.</strong> The guest gets message 1. The OPS group sees a CONFIRMED card.</li>
   <li data-time="2 days before" data-group="OPS"><strong>Arrival details.</strong> Message 2 goes out between 15:00 and 21:00.</li>
   <li data-time="Up to 7 days before" data-group="Finance"><strong>Door code card.</strong> Once the ID is on file. You set a new code and send it.</li>
-  <li data-time="Day before" data-group="Finance"><strong>Balance and deposit.</strong> The guest pays the balance and the PHP 1,000 deposit. The door code card shows if they were received.</li>
+  <li data-time="Day before" data-group="Finance"><strong>Deposit.</strong> The guest pays the PHP 800 deposit, if it was not paid with the booking. The door code card shows if it was received.</li>
   <li data-time="Check-in 14:00" data-group="OPS"><strong>Stay begins.</strong> The morning card in OPS lists the arrival.</li>
   <li data-time="Mid-stay" data-group="OPS"><strong>Refresh.</strong> Message 4, for stays of 5 nights or more.</li>
   <li data-time="09:00-12:00" data-group="OPS"><strong>Check-out reminder.</strong> Message 5.1.</li>

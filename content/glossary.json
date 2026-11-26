@@ -1,7 +1,7 @@
 {
   "balance": {
     "term": "Balance",
-    "def": "The rest of the stay cost after the reservation fee. The guest pays it, with the security deposit, at least one day before check-in."
+    "def": "Only on a booking made under the old rule (part paid): the rest of the stay cost. That booking keeps its balance until it ends. New direct bookings are paid in full to confirm and have no balance."
   },
   "brownout": {
     "term": "Brownout",
@@ -25,7 +25,7 @@
   },
   "deposit": {
     "term": "Deposit",
-    "def": "The PHP 1,000 refundable security deposit on a direct booking. It is paid with the balance and is returned after the check-out inspection finds no problem. Airbnb bookings carry no cash deposit."
+    "def": "The PHP 800 refundable security deposit on a direct booking. It is paid with the booking or by the day before check-in. It is returned after the check-out inspection finds no problem, to the same account or payment mode, as soon as possible and within 3 business days of check-out. Airbnb bookings carry no cash deposit."
   },
   "digest": {
     "term": "Digest",
@@ -58,7 +58,7 @@
   },
   "hold": {
     "term": "Hold",
-    "def": "The dates kept for a guest for 24 hours while the guest sends the reservation fee. If nothing is paid in that time, the hold is released and the guest owes nothing."
+    "def": "The dates kept for a guest for 24 hours while the guest sends the payment. It is used only when check-in is 5 or more days away. If nothing is paid in that time, the hold is released and the guest owes nothing."
   },
   "inquiry": {
     "term": "Inquiry",
@@ -98,7 +98,7 @@
   },
   "reservation-fee": {
     "term": "Reservation fee",
-    "def": "50 percent of the stay, paid to secure the dates once the payment is checked. It is fully refunded when the guest cancels 5 or more days before check-in."
+    "def": "The old 50 percent part payment. New direct bookings do not use it: the full stay is paid to confirm. A booking made under the old rule keeps it until the booking ends."
   },
   "stay-picker": {
     "term": "Stay picker",
