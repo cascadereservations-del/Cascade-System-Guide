@@ -249,7 +249,6 @@ function indexChapter(ch) {
 const icon = (n, cls = 'icon') => `<svg class="${cls}" aria-hidden="true"><use href="#i-${n}"/></svg>`
 const jsonForScript = (o) => JSON.stringify(o).replace(/[<\u2028\u2029]/g, (c) => '\\u' + c.charCodeAt(0).toString(16).padStart(4, '0'))
 const stamp = new Intl.DateTimeFormat('en-CA', { timeZone: 'Asia/Manila', year: 'numeric', month: '2-digit', day: '2-digit' }).format(new Date())
-const FONTS = 'https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&amp;family=Raleway:wght@400;500;600;700;800&amp;display=swap'
 const SHELL_IDS = ['csg-main', 'csg-toc', 'csg-menu', 'csg-search', 'csg-search-btn', 'csg-search-input', 'csg-results', 'csg-theme', 'csg-print', 'glossary', 'search-index']
 
 function tocHtml(list) {
@@ -319,9 +318,6 @@ function build(kind) {
 <meta name="color-scheme" content="light dark">
 <title>${label} - Cascade Hideaway</title>
 <meta name="description" content="Cascade Hideaway ${label.toLowerCase()}: how things work, step by step.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="${FONTS}">
 <link rel="icon" type="image/png" sizes="32x32" href="../assets/favicon-32.png">
 <link rel="apple-touch-icon" href="../assets/apple-touch-icon-180.png">
 <link rel="stylesheet" href="../assets/guide.css?v=${assetVer('guide.css')}">
